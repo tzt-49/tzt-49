@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, Thant Zin Tun
 
-<!--
-**tzt-49/tzt-49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="photo/banner.jpg">
 
-Here are some ideas to get you started:
+I'm a junior software developer with a strong focus on backend development, specializing in building robust applications using Java and Spring Boot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Frameworks
+
+- Spring Framework
+- Java EE 7 Development
+
+# Languages
+
+- Java
