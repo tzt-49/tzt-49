@@ -12,3 +12,9 @@ I'm a junior software developer with a strong focus on backend development, spec
 # Languages
 
 - Java
+
+# Database & Infrastructure
+
+- PostgreSQL
+- MYSQL
+- Docker
